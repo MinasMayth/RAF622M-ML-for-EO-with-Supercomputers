@@ -27,9 +27,9 @@ By completing this course, you will be able to:
 
 ---
 
-## Lab Structure (8 Sessions × 120 minutes)
+## Lab Structure (7 Labs × 120 minutes)
 
-Each lab builds progressively toward a complete ML pipeline.
+Each lab builds progressively toward a complete ML pipeline. Labs 4 and 5 each have two notebooks.
 
 ### Lab 1: Judoor Account and Access to HPC
 **Week 1 | Duration: 120 min | Mode: Online**
@@ -71,7 +71,8 @@ Each lab builds progressively toward a complete ML pipeline.
 - ✅ Custom Python kernel (ML-EO Course)
 - ✅ Git identity configuration
 
-📓 **Notebook:** [`lab2_jupyter_jsc_git.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab2_jupyter_jsc_git.ipynb)
+📓 **Notebook:** [`lab2_jupyter_jsc_git.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab2_jupyter_jsc_git.ipynb)  
+📄 **Landing page:** [Lab 2 unit page](../units/lab2/README.md)
 
 ---
 
@@ -92,71 +93,78 @@ Each lab builds progressively toward a complete ML pipeline.
 - ✅ Scene metadata (dates, cloud cover, bands)
 - ✅ Downloaded GeoTIFF imagery
 
-📓 **Notebook:** [`lab3_1_data_acquisition.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab3_1_data_acquisition.ipynb)
+📓 **Notebook:** [`lab3_1_data_acquisition.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab3_1_data_acquisition.ipynb)  
+📄 **Landing page:** [Lab 3 unit page](../units/lab3/README.md)
 
 ---
 
-### Lab 4: Data Preprocessing
-**Week 8 | Duration: 120 min | Mode: Online**
+### Lab 4: Preprocessing & Patch Extraction
+**Weeks 8-9 | Duration: 120 min | Mode: Online**
 
 **Topics:**
 - Loading and inspecting GeoTIFF imagery
 - Normalization techniques (min-max, standardization, percentile clipping)
 - Matching imagery with CORINE land cover labels
 - Creating train/validation/test splits (70/15/15)
-- Saving intermediate artifacts for downstream use
-
-**Deliverables:**
-- ✅ Normalized imagery ready for patching
-- ✅ Train/val/test split definitions
-- ✅ Normalization parameters (saved for inference)
-- ✅ Dataset metadata (bands, classes, dimensions)
-
-📓 **Notebook:** [`lab4_preprocessing_patches.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab4_1_data_preprocessing.ipynb) — preprocessing section
-
----
-
-### Lab 5: Patch Extraction
-**Week 9 | Duration: 120 min | Mode: Online**
-
-**Topics:**
 - Extracting fixed-size patches (224×224) for deep learning
-- Writing clean patch metadata
 - Balancing classes across train/val/test splits
 - Persisting patches efficiently (NumPy/NPZ)
 
 **Deliverables:**
-- ✅ Patch datasets for train/val/test
-- ✅ Patch-level metadata and integrity checks
-- ✅ Saved patch arrays ready for training
+- ✅ Normalized imagery and train/val/test split definitions
+- ✅ Normalization parameters (saved for inference)
+- ✅ Patch datasets for train/val/test with patch-level metadata
 
-📓 **Notebook:** [`lab4_preprocessing_patches.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab4_2_patch_extraction.ipynb) — patch extraction section
+📓 **Notebook A:** [`lab4_1_data_preprocessing.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab4_1_data_preprocessing.ipynb) — preprocessing section  
+📓 **Notebook B:** [`lab4_2_patch_extraction.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab4_2_patch_extraction.ipynb) — patch extraction section  
+📄 **Landing page:** [Lab 4 unit page](../units/lab4/README.md)
 
 ---
 
-### Lab 6: Baseline Model Training
-**Week 11 | Duration: 120 min | Mode: Online**
+### Lab 5: CNN Training & Class Imbalance
+**Weeks 10-11 | Duration: 120 min | Mode: Online**
 
 **Topics:**
 - Building CNN classifier with PyTorch
 - Creating custom PyTorch Datasets and DataLoaders
 - Training loop implementation (forward/backward passes)
+- Organizing code with PyTorch Lightning (`Trainer`, `LightningModule`, `LightningDataModule`)
 - Learning rate scheduling and early stopping
-- Model checkpointing (save best model)
+- Handling class imbalance (class-weighted loss or weighted random sampler)
 - Submitting GPU training jobs via SLURM
 
 **Deliverables:**
-- ✅ Trained baseline CNN model
-- ✅ Training curves (loss, accuracy)
-- ✅ Best model checkpoint
-- ✅ SLURM submission script for batch jobs
+- ✅ Trained CNN model with imbalance-aware diagnostics
+- ✅ Training curves (loss, accuracy) and best model checkpoint
+- ✅ Balanced accuracy, macro-F1, and confusion matrix
 
-📓 **Notebook:** [`lab5_1_cnn_training.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab5_1_cnn_training.ipynb)
+📓 **Notebook A:** [`lab5_1_cnn_training.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab5_1_cnn_training.ipynb)  
+📓 **Notebook B:** [`lab5_2_pytorch_lightning.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab5_2_pytorch_lightning.ipynb)  
+📄 **Landing page:** [Lab 5 unit page](../units/lab5/README.md)
 
 ---
 
-### Lab 7: Model Evaluation Metrics
+### Lab 6: TerraTorch Fine-tuning
 **Week 12 | Duration: 120 min | Mode: Online**
+
+**Topics:**
+- Overview of TerraTorch and geospatial foundation models
+- Preparing TerraTorch config for Sentinel-2 land cover
+- Running fine-tuning on JURECA (CLI + SLURM submission)
+- Logging, checkpoints, and experiment tracking
+
+**Deliverables:**
+- ✅ TerraTorch config tailored to the course dataset
+- ✅ Fine-tuned model checkpoint
+- ✅ Notes on hyperparameters and runtime performance
+
+📓 **Notebook:** [`lab6_terratorch_finetuning.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab6_terratorch_finetuning.ipynb) (with `lab6_config.yaml`)  
+📄 **Landing page:** [Lab 6 unit page](../units/lab6/README.md)
+
+---
+
+### Lab 7: Model Evaluation & Metrics
+**Week 13 | Duration: 120 min | Mode: Online**
 
 **Topics:**
 - Loading trained models and test data
@@ -174,25 +182,8 @@ Each lab builds progressively toward a complete ML pipeline.
 - ✅ Sample predictions (correct/incorrect)
 - ✅ Recommendations for improvement
 
-📓 **Notebook:** [`lab7_model_evaluation.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab7_model_evaluation.ipynb)
-
----
-
-### Lab 8: TerraTorch Fine-tuning
-**Week 13 | Duration: 120 min | Mode: Online**
-
-**Topics:**
-- Overview of TerraTorch and geospatial foundation models
-- Preparing TerraTorch config for Sentinel-2 land cover
-- Running fine-tuning on JURECA (CLI + SLURM submission)
-- Logging, checkpoints, and experiment tracking
-
-**Deliverables:**
-- ✅ TerraTorch config tailored to the course dataset
-- ✅ Fine-tuned model checkpoint
-- ✅ Notes on hyperparameters and runtime performance
-
-📓 **Notebook:** [`lab6_terratorch_finetuning.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab6_terratorch_finetuning.ipynb)
+📓 **Notebook:** [`lab7_model_evaluation.ipynb`](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab7_model_evaluation.ipynb)  
+📄 **Landing page:** [Lab 7 unit page](../units/lab7/README.md)
 
 ---
 
@@ -252,7 +243,7 @@ All lab notebooks are available in
 ## Assessment
 
 ### Lab Participation
-- Complete all 8 lab exercises
+- Complete all 7 lab exercises
 - Submit working code and results
 - Document preprocessing and training choices
 

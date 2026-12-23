@@ -184,7 +184,7 @@ Reduce batch size and/or workers; verify GPU allocation.
 ## 📖 Core Resources
 
 - [JSC JURECA Docs](https://apps.fz-juelich.de/jsc/hps/jureca/)
-- [Jupyter-JSC Guide](https://apps.fz-juelich.de/jsc/hps/jupyter/)
+- [Jupyter-JSC](https://jupyter.jsc.fz-juelich.de/hub/login)
 - [Google Earth Engine Docs](https://developers.google.com/earth-engine)
 - [PyTorch Tutorials](https://pytorch.org/tutorials/)
 
