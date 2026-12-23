@@ -12,7 +12,7 @@ Welcome to the course! This module guides you through building a complete ML pip
   - Samy Hashim (s.hashim@fz-juelich.de) - Lab Instructor
   - Ehsan Zandi (e.zandi@fz-juelich.de)
 - **Semester:** Spring 2025-2026
-- **Modality:** Mixed in-person/online (Iceland + Germany)
+- **Modality:** Mixed in-person/online (University of Iceland + Germany)
 - **HPC Resources:** JURECA (JSC/Judoor account required)
 
 ### Learning Outcomes
@@ -81,7 +81,7 @@ Each lab builds progressively toward a complete ML pipeline. Labs 4 and 5 each h
 
 **Topics:**
 - Google Earth Engine (GEE) setup and authentication
-- Defining Area of Interest (AOI) in Iceland
+- Defining Area of Interest (AOI) in Central Europe (Bavaria, Germany)
 - Querying Sentinel-2 image collections
 - Cloud filtering and scene selection
 - Visualizing satellite imagery (RGB, false color)
@@ -89,7 +89,7 @@ Each lab builds progressively toward a complete ML pipeline. Labs 4 and 5 each h
 
 **Deliverables:**
 - ✅ GEE authenticated account
-- ✅ 4 Sentinel-2 scenes (summer 2024, <20% cloud cover)
+- ✅ 4 Sentinel-2 scenes (2018 growing season, ≤30% cloud cover)
 - ✅ Scene metadata (dates, cloud cover, bands)
 - ✅ Downloaded GeoTIFF imagery
 

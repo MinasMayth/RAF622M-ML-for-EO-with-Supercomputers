@@ -3,7 +3,7 @@
 **Notebook:** [lab3_1_data_acquisition.ipynb](https://github.com/MinasMayth/RAF622M-ML-for-EO-with-Supercomputers/blob/main/notebooks/iceland-ml/lab3_1_data_acquisition.ipynb)
 
 ## Scope
-Acquire and inspect Sentinel-2 data for the Iceland case study.
+Acquire and inspect Sentinel-2 data for the course case study (Central Europe / Bavaria AOI, 2018).
 
 ## Learning outcomes
 - Authenticate and access imagery sources used in the course workflow.
